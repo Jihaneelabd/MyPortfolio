@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jihane Elabdellaoui — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">JE<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero"           class="nav-link active">Accueil</a></li>
+      <li><a href="#about"          class="nav-link">A propos</a></li>
+      <li><a href="#languages"      class="nav-link">Langues</a></li>
+      <li><a href="#skills"         class="nav-link">Competences</a></li>
+      <li><a href="#education"      class="nav-link">Formation</a></li>
+      <li><a href="#certifications" class="nav-link">Certificats</a></li>
+      <li><a href="#contact"        class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="ri-sun-line" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="hero">
+    <!-- Railway-style grid -->
+    <div class="hero-grid"></div>
+    <!-- Static ambient glow -->
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <!-- Mouse spotlight -->
+    <div class="hero-spotlight" id="heroSpotlight"></div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-badge reveal-hero">
+          <span class="badge-dot"></span>
+          Disponible pour un stage
+          <span class="badge-arrow">&#8599;</span>
+        </div>
+
+        <h1 class="hero-title reveal-hero" style="transition-delay:.08s">
+          Jihane<br /><em>Elabdellaoui</em>
+        </h1>
+
+        <p class="hero-tagline reveal-hero" style="transition-delay:.16s">
+          <span id="typedText"></span><span class="cursor">|</span>
+        </p>
+
+        <p class="hero-desc reveal-hero" style="transition-delay:.24s">
+          Etudiante a double cursus — Comptabilite-Finance-Fiscalite
+          et Developpement Web. A la croisee des chiffres et du code,
+          je cherche a creer de la valeur dans un monde numerique.
+        </p>
+
+        <div class="hero-cta reveal-hero" style="transition-delay:.32s">
+          <a href="#contact" class="btn btn-primary mag-btn">
+            Me contacter <i class="ri-arrow-right-line"></i>
+          </a>
+          <a href="#about" class="btn btn-ghost mag-btn">
+            Decouvrir <i class="ri-arrow-down-line"></i>
+          </a>
+        </div>
+
+        <div class="hero-stats reveal-hero" style="transition-delay:.4s">
+          <div class="hstat">
+            <span class="hstat-num" data-count="3">0</span><span class="hstat-num">+</span>
+            <span class="hstat-label">Certificats</span>
+          </div>
+          <div class="hstat-sep"></div>
+          <div class="hstat">
+            <span class="hstat-num" data-count="2">0</span>
+            <span class="hstat-label">Formations</span>
+          </div>
+          <div class="hstat-sep"></div>
+          <div class="hstat">
+            <span class="hstat-num" data-count="6">0</span>
+            <span class="hstat-label">Competences</span>
+          </div>
+          <div class="hstat-sep"></div>
+          <div class="hstat">
+            <span class="hstat-num" data-count="20">0</span>
+            <span class="hstat-label">Ans</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <span class="section-eyebrow">A propos</span>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <h2 class="section-title">Une etudiante a<br /><em>double expertise.</em></h2>
+          <p class="body-text">
+            Je suis Jihane Elabdellaoui, 20 ans, basee a Mohammedia au Maroc.
+            Je poursuis simultanement deux formations : une licence en Sciences
+            Economiques specialite Comptabilite-Finance-Fiscalite, et une
+            formation en Developpement Web a la Management Digital School.
+          </p>
+          <p class="body-text" style="margin-top:14px">
+            Je crois que la combinaison finance et technologie represente un avantage
+            rare et decisif. Rigoureuse, organisee et toujours curieuse, je cherche
+            un stage pour decouvrir un environnement professionnel concret.
+          </p>
+          <div class="about-chips">
+            <span class="chip">Rigoureuse</span>
+            <span class="chip">Organisee</span>
+            <span class="chip">Curieuse</span>
+            <span class="chip">Finance</span>
+            <span class="chip">Dev Web</span>
+          </div>
+          <a href="#contact" class="btn btn-primary mag-btn" style="margin-top:4px">
+            Demander un stage <i class="ri-briefcase-line"></i>
+          </a>
+        </div>
+        <div class="about-right reveal" style="transition-delay:.15s">
+          <div class="info-card glow-card">
+            <div class="info-row">
+              <div class="info-icon"><i class="ri-map-pin-2-line"></i></div>
+              <div>
+                <span class="info-label">Localisation</span>
+                <span class="info-val">Beni Yakhlef, Mohammedia — Maroc</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="ri-mail-line"></i></div>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-val">jihaneelab02@gmail.com</span>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="ri-phone-line"></i></div>
+              <div>
+                <span class="info-label">Telephone</span>
+                <span class="info-val">+212 777 423 885</span>
+              </div>
+            </div>
+            <div class="info-row" style="border-bottom:none">
+              <div class="info-icon"><i class="ri-linkedin-box-line"></i></div>
+              <div>
+                <span class="info-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/JIHANE-EL-ABDELLAOUI"
+                   target="_blank" class="info-val info-link">JIHANE-EL-ABDELLAOUI</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ LANGUAGES ═══════════ -->
+  <section class="section languages-section" id="languages">
+    <div class="container">
+      <span class="section-eyebrow">Langues</span>
+      <h2 class="section-title reveal">Je m'exprime en<em>.</em></h2>
+      <div class="lang-grid">
+
+        <div class="lang-card glow-card reveal">
+          <div class="lang-header">
+            <span class="lang-flag">&#127474;&#127462;</span>
+            <div>
+              <div class="lang-name">Arabe</div>
+              <span class="lang-tag native">Langue maternelle</span>
+            </div>
+            <span class="lang-pct">100%</span>
+          </div>
+          <div class="lang-track"><div class="lang-fill" data-w="100" style="background:var(--accent)"></div></div>
+          <p class="lang-desc">Communication quotidienne, lecture et ecriture avancees.</p>
+        </div>
+
+        <div class="lang-card glow-card reveal" style="transition-delay:.1s">
+          <div class="lang-header">
+            <span class="lang-flag">&#127468;&#127463;</span>
+            <div>
+              <div class="lang-name">Anglais</div>
+              <span class="lang-tag fluent">Courant</span>
+            </div>
+            <span class="lang-pct">80%</span>
+          </div>
+          <div class="lang-track"><div class="lang-fill" data-w="80" style="background:var(--accent-2)"></div></div>
+          <p class="lang-desc">Lecture, ecriture et communication professionnelle.</p>
+        </div>
+
+        <div class="lang-card glow-card reveal" style="transition-delay:.2s">
+          <div class="lang-header">
+            <span class="lang-flag">&#127467;&#127479;</span>
+            <div>
+              <div class="lang-name">Francais</div>
+              <span class="lang-tag inter">Intermediaire</span>
+            </div>
+            <span class="lang-pct">55%</span>
+          </div>
+          <div class="lang-track"><div class="lang-fill" data-w="55" style="background:#f59e0b"></div></div>
+          <p class="lang-desc">Etudes universitaires et communication academique.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SKILLS ═══════════ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <span class="section-eyebrow">Competences</span>
+      <h2 class="section-title reveal">Ce que je maitrise<em>.</em></h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ EDUCATION ═══════════ -->
+  <section class="section education" id="education">
+    <div class="container">
+      <span class="section-eyebrow">Formation</span>
+      <h2 class="section-title reveal">Mon parcours<em>.</em></h2>
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CERTIFICATIONS ═══════════ -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <span class="section-eyebrow">Certificats</span>
+      <h2 class="section-title reveal">Mes certifications<em>.</em></h2>
+      <div class="certs-grid" id="certsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-left reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Travaillons<br /><em>ensemble.</em></h2>
+          <p class="body-text">
+            Je recherche un stage d'observation pour decouvrir un environnement
+            professionnel. N'hesitez pas a me contacter.
+          </p>
+          <div class="clinks">
+            <a href="mailto:jihaneelab02@gmail.com" class="clink">
+              <div class="clink-icon"><i class="ri-mail-send-line"></i></div>
+              <div>
+                <span class="clink-label">Email</span>
+                <span class="clink-val">jihaneelab02@gmail.com</span>
+              </div>
+              <i class="ri-arrow-right-up-line clink-arrow"></i>
+            </a>
+            <a href="tel:+212777423885" class="clink">
+              <div class="clink-icon"><i class="ri-phone-line"></i></div>
+              <div>
+                <span class="clink-label">Telephone</span>
+                <span class="clink-val">+212 777 423 885</span>
+              </div>
+              <i class="ri-arrow-right-up-line clink-arrow"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/JIHANE-EL-ABDELLAOUI"
+               target="_blank" class="clink">
+              <div class="clink-icon"><i class="ri-linkedin-box-line"></i></div>
+              <div>
+                <span class="clink-label">LinkedIn</span>
+                <span class="clink-val">JIHANE-EL-ABDELLAOUI</span>
+              </div>
+              <i class="ri-arrow-right-up-line clink-arrow"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glow-card reveal" id="contactForm" style="transition-delay:.15s">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nom complet</label>
+              <input type="text" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="votre@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Sujet</label>
+            <input type="text" placeholder="Proposition de stage..." required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width mag-btn">
+            Envoyer le message <i class="ri-send-plane-line"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="ri-checkbox-circle-line"></i> Message envoye avec succes !
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">JE<span class="dot">.</span></div>
+        <p class="footer-copy">2025 Jihane Elabdellaoui</p>
+        <a href="#hero" class="back-top mag-btn" aria-label="Retour en haut">
+          <i class="ri-arrow-up-line"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
